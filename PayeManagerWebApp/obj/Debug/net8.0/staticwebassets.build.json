@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "5R6OMgP53jcPe4xN3BZA/ERTIHj4Jcb7h9dhswHfPgA=",
+  "Source": "PayeManagerWebApp",
+  "BasePath": "_content/PayeManagerWebApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "PayeManagerWebApp\\wwwroot",
+      "Source": "PayeManagerWebApp",
+      "ContentRoot": "C:\\Users\\balla\\dotnet_projects\\PAYE_Manager\\PayeManagerWebApp\\wwwroot\\",
+      "BasePath": "_content/PayeManagerWebApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\balla\\dotnet_projects\\PAYE_Manager\\PayeManagerWebApp\\wwwroot\\css\\app.css",
+      "SourceId": "PayeManagerWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\balla\\dotnet_projects\\PAYE_Manager\\PayeManagerWebApp\\wwwroot\\",
+      "BasePath": "_content/PayeManagerWebApp",
+      "RelativePath": "css/app.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\app.css"
+    },
+    {
+      "Identity": "C:\\Users\\balla\\dotnet_projects\\PAYE_Manager\\PayeManagerWebApp\\wwwroot\\images\\Logo Maker 2025_10_22_07_14_40.png",
+      "SourceId": "PayeManagerWebApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\balla\\dotnet_projects\\PAYE_Manager\\PayeManagerWebApp\\wwwroot\\",
+      "BasePath": "_content/PayeManagerWebApp",
+      "RelativePath": "images/Logo Maker 2025_10_22_07_14_40.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Logo Maker 2025_10_22_07_14_40.png"
+    }
+  ]
+}

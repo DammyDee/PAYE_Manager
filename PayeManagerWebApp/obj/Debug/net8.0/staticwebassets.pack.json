@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\balla\\dotnet_projects\\PAYE_Manager\\PayeManagerWebApp\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\balla\\dotnet_projects\\PAYE_Manager\\PayeManagerWebApp\\wwwroot\\images\\Logo Maker 2025_10_22_07_14_40.png",
+      "PackagePath": "staticwebassets\\images\\Logo Maker 2025_10_22_07_14_40.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PayeManagerWebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PayeManagerWebApp.props",
+      "PackagePath": "build\\PayeManagerWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PayeManagerWebApp.props",
+      "PackagePath": "buildMultiTargeting\\PayeManagerWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PayeManagerWebApp.props",
+      "PackagePath": "buildTransitive\\PayeManagerWebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

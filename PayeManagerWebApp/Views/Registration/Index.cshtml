@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Registration";
+}
+@model Employer;
+
+<h2 class="title">Register</h2>
+<form asp-controller="Registration" asp-action="Index" method="post" class="login-form">
+    <div class="pid">
+        <label asp-for="EmployerId"></label>
+        <input type="text" asp-for="EmployerId" placeholder="Employer ID" required />
+    </div>
+    <div class="password">
+        <label asp-for="CompanyName"></label>
+        <input type="text" asp-for="CompanyName" placeholder="Company Name" required />
+    </div>
+    <div class="password">
+        <label asp-for="RegistrationNumber"></label>
+        <input type="text" asp-for="RegistrationNumber" placeholder="Registration Number" required />
+    </div>
+    <div class="submit-btn">
+        <button type="submit">Register</button>
+    </div>
+</form>

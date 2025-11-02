@@ -1,0 +1,16 @@
+﻿<form class="login-form" action="" method="post">
+    <div class="pid">
+        <label for="payerId">Payer ID:</label>
+        <input type="text" name="payerId" placeholder="PayerID" required />
+    </div>
+    <div class="password">
+        <label for="password">Password:</label>
+        <input type="password" name="password" placeholder="Password" required />
+    </div>
+    <div class="submit-btn">
+        <button type="submit">Login</button>
+    </div>
+    <div>
+        <p>Don't have an account? <a asp-controller="Registration" asp-action="Index">Register here</a></p>
+    </div>
+</form>
