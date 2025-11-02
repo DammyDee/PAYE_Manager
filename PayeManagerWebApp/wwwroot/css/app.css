@@ -127,7 +127,7 @@ hr{
   width: 30%;
   text-align: left;
   color: rgb(192, 164, 164);
-  font-weight: bold;
+  /* font-weight: bold; */
 }
 
 .submit-btn>button{
